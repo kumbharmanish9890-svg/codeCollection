@@ -77,6 +77,16 @@ class stackAllOperations
 	}
 
 
+	public static void printStack(myStack st)
+	{
+
+		while(!st.checkIsEmpty())
+		{
+
+			System.out.println(st.peek());
+			st.pop();
+		}
+	}
 	public static void main(String args[])
 	{
 
@@ -84,21 +94,24 @@ class stackAllOperations
 		st.push(50);
 		st.push(40);
 		st.push(78);
-		st.push(79);
+		//st.push(79);
 
 
-		st.pop();
-		System.out.println(st.getSize());
+		//st.pop();
+		//System.out.println(st.getSize());
+		//System.out.println(st.peek());
 
-		System.out.println(st.peek());
+		//System.out.println(st.getCapacity());
 
-		System.out.println(st.getCapacity());
+		//st.pop();
+		//st.pop();
+		//st.pop();
 
-		st.pop();
-		st.pop();
-		st.pop();
+		//System.out.println(st.checkIsEmpty());
 
-		System.out.println(st.checkIsEmpty());
+		System.out.println("stack Elements");
+
+		printStack(st);
 
 
 	}
