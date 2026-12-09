@@ -1,3 +1,4 @@
+import java.util.*;
 class implementQue
 {
 
@@ -100,6 +101,17 @@ class implementQue
 
 
 		System.out.println(q.enqueue(30));
+		System.out.println(q.enqueue(79));
+		System.out.println(q.enqueue(36));
+		System.out.println(q.enqueue(99));
+
+
+		System.out.println(q.dequeue());
+
+		System.out.println(q.getRear());
+
+		System.out.println(q.getFront());
+
 
 	}
 }
