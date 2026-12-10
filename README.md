@@ -77,4 +77,4 @@ A collection of beginner-to-intermediate Java programs covering core concepts, s
 
 ## Author
 
-_Your Name_
+Manish Kumbhar
