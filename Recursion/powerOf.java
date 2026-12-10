@@ -10,7 +10,7 @@ class powerOf
 			return 1;
 		}
 
-		return n * powerOfNum(n-1);
+		return 2 * powerOfNum(n-1);
 	}
 	public static void main(String args[])
 	{
