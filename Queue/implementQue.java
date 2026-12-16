@@ -46,6 +46,10 @@ class implementQue
 				int removeval = arr[front];
 				arr[front] = -1;
 				front ++;
+
+
+
+				whaw
 				size--;
 				return removeval;
 			}
